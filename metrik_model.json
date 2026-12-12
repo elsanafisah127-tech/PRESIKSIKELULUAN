@@ -1,0 +1,18 @@
+{
+  "metrik": {
+    "akurasi": 0.8217,
+    "f1": 0.8587,
+    "roc_auc": 0.8963,
+    "n_train": 2400,
+    "n_test": 600
+  },
+  "importance": {
+    "kat__partisipasi_Rendah": 0.0483,
+    "kat__partisipasi_Sedang": 0.0136,
+    "kat__partisipasi_Tinggi": 0.0322,
+    "remainder__kehadiran": 0.2087,
+    "remainder__nilai_tugas": 0.207,
+    "remainder__nilai_uts": 0.3577,
+    "remainder__jam_belajar": 0.1325
+  }
+}
